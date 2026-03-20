@@ -1,0 +1,13 @@
+Kevin Madderom - CSCI 384
+
+Chess - Python
+
+Instructions: run the program in python. Using the terminal you may also write "py chess.py" to run the program/game. Once running, the main menu will be presented and two options are available. "Player vs AI" or "AI vs AI", to play against the game agent, select "Player vs AI" and you will be put in a game. 
+
+Once game has started: the player has the first turn, click a piece to select it and valid moves will show highlighted in green. Click the destination square you want to move the piece to that location. The game end when checkmate or a draw condition is reached. Click "Return to Menu" to start a new game, switch to a different mode, or quit by hitting the close box in the top-right of the program window. 
+
+Notes:
+
+- AI is team black in "Player vs AI" mode
+- The AI may take a few moments to make a move, this is due to the depth level and computational output of the search algorithm.
+- Special rules such as pawn promotion, castling, ect. are not implemented. This is purely legal game moves with checks implemented, checkmate to win. More about this game is detailed in the PowerPoint presentation attached with this.
